@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Result</title>
+</head>
+<body>
+
+<h1 id="resultText"></h1>
+<nav class="navbar">
+  <!-- Left Logo -->
+  <div class="nav-left">
+    <h2 class="logo">Career Bridge</h2>
+  </div>
+
+  <!-- Center Links -->
+  <ul class="nav-center">
+    
+     <li> <a href="/">Home</a></li>
+    <li class="dropdown">
+      <span class="dropbtn">All Courses ▾</span>
+      <div class="dropdown-content">
+        <a href="#">Software Development</a>
+        <a href="#">Data Science</a>
+        <a href="#">UI/UX Design</a>
+        <a href="#">Business Analytics</a>
+      </div>
+    </li>
+    <li onclick="checkLoginAndProceed('profile')">Profile</li>
+
+    <li onclick="openSignup()">Signup</li>
+    <li onclick="openSignin()">Signin</li>
+  </ul>
+
+
+<script src="static/script.js"></script>
+
+let data=
+JSON.parse(localStorage.getItem("analysis"))
+
+let box=
+document.getElementById("resultText")
+
+box.innerHTML=`
+
+<h2>Student Analysis</h2>
+
+Logic : ${data.logic}<br>
+Creativity : ${data.creativity}<br>
+Practice : ${data.practice}<br>
+Personality : ${data.personality}<br>
+Technical : ${data.technical}<br>
+Domain Knowledge : ${data.domainKnowledge}<br>
+Aptitude : ${data.aptitude}<br>
+
+<hr>
+
+<h2>Recommended Roadmap</h2>
+
+`
+
+data.roadmap.forEach(c=>{
+
+box.innerHTML+=
+"📌 "+c[0]+" ("+c[1]+")<br>"
+
+})
+
+</script>
+
+</body>
+</html>

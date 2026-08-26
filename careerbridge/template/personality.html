@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Career Assessment</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Poppins;
+background:#f5f7fb;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.container{
+width:600px;
+background:white;
+border-radius:15px;
+box-shadow:0 5px 20px rgba(0,0,0,0.1);
+overflow:hidden;
+}
+
+.progress{
+height:8px;
+background:#ddd;
+}
+
+.progress-bar{
+height:8px;
+width:6%;
+background:#4f46e5;
+transition:0.4s;
+}
+
+.slider{
+display:flex;
+width:1600%;
+transition:0.5s ease-in-out;
+}
+
+
+.slide{
+width:100%;
+padding:30px;
+box-sizing:border-box;
+}
+
+.question{
+font-size:20px;
+margin-bottom:20px;
+}
+
+.options label{
+display:block;
+background:#eef2ff;
+margin:10px 0;
+padding:12px;
+border-radius:8px;
+cursor:pointer;
+}
+
+.options input{
+margin-right:10px;
+}
+
+button{
+margin-top:20px;
+padding:10px 25px;
+border:none;
+background:#4f46e5;
+color:white;
+border-radius:8px;
+cursor:pointer;
+}
+
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<div class="progress">
+<div class="progress-bar" id="bar"></div>
+</div>
+
+<div class="slider" id="slider">
+
+<!-- Q1 -->
+<div class="slide">
+<div class="question">1. When solving a problem, you prefer:</div>
+<div class="options">
+<label><input type="radio" name="q1">Logical step-by-step analysis</label>
+<label><input type="radio" name="q1">Creative brainstorming</label>
+<label><input type="radio" name="q1">Trying practical solutions</label>
+<label><input type="radio" name="q1">Asking others for opinions</label>
+</div>
+<button onclick="next(1)">Next</button>
+
+</div>
+
+<!-- Q2 -->
+<div class="slide">
+<div class="question">2. You make decisions mainly using:</div>
+<div class="options">
+<label><input type="radio" name="q2">Data and facts</label>
+<label><input type="radio" name="q2">Intuition and feelings</label>
+<label><input type="radio" name="q2">Past experience</label>
+<label><input type="radio" name="q2">Advice from others</label>
+</div>
+<button onclick="next(2)">Next</button>
+</div>
+
+<!-- Q3 -->
+<div class="slide">
+<div class="question">3. In a group project, you usually:</div>
+<div class="options">
+<label><input type="radio" name="q3">Analyze and plan</label>
+<label><input type="radio" name="q3">Generate ideas</label>
+<label><input type="radio" name="q3">Implement tasks</label>
+<label><input type="radio" name="q3">Coordinate team</label>
+</div>
+<button onclick="next(3)">Next</button>
+</div>
+
+<div class="slide">
+<div class="question">4. You prefer tasks that are:</div>
+<div class="options">
+<label><input type="radio" name="q4">Structured</label>
+<label><input type="radio" name="q4">Open-ended</label>
+<label><input type="radio" name="q4">Hands-on</label>
+<label><input type="radio" name="q4">Team-oriented</label>
+</div>
+<button onclick="next(4)">Next</button>
+</div>
+
+<div class="slide">
+<div class="question">4. You prefer tasks that are:</div>
+<div class="options">
+<label><input type="radio" name="q4">Structured</label>
+<label><input type="radio" name="q4">Open-ended</label>
+<label><input type="radio" name="q4">Hands-on</label>
+<label><input type="radio" name="q4">Team-oriented</label>
+</div>
+<button onclick="next(4)">Next</button>
+</div>
+
+<div class="slide">
+<div class="question">5. Your strongest trait is:</div>
+<div class="options">
+<label><input type="radio" name="q5">Logic</label>
+<label><input type="radio" name="q5">Creativity</label>
+<label><input type="radio" name="q5">Practicality</label>
+<label><input type="radio" name="q5">Communication</label>
+</div>
+<button onclick="next(5)">Next</button>
+</div>
+
+
+<div class="slide">
+<div class="question">6. When stressed, you:</div>
+<div class="options">
+<label><input type="radio" name="q6">Analyze the situation</label>
+<label><input type="radio" name="q6">Escape into creative work</label>
+<label><input type="radio" name="q6">Take action to fix it</label>
+<label><input type="radio" name="q6">Talk to others</label>
+</div>
+<button onclick="next(6)">Next</button>
+</div>
+
+<div class="slide">
+<div class="question">7. You feel most satisfied when:</div>
+<div class="options">
+<label><input type="radio" name="q7">Solving puzzles</label>
+<label><input type="radio" name="q7">Creating something new</label>
+<label><input type="radio" name="q7">Building something</label>
+<label><input type="radio" name="q7">Helping others</label>
+</div>
+<button onclick="next(7)">Next</button>
+</div>
+
+<div class="slide">
+<div class="question">8. You prefer learning by:</div>
+<div class="options">
+<label><input type="radio" name="q8">Reading and analyzing</label>
+<label><input type="radio" name="q8">Visualizing ideas</label>
+<label><input type="radio" name="q8">Practicing</label>
+<label><input type="radio" name="q8">Discussing</label>
+</div>
+<button onclick="next(8)">Next</button>
+</div>
+
+<div class="slide">
+<div class="question">9. You enjoy working:</div>
+<div class="options">
+<label><input type="radio" name="q9">Alone</label>
+<label><input type="radio" name="q9">Independently but creatively</label>
+<label><input type="radio" name="q9">On real tasks</label>
+<label><input type="radio" name="q9">With people</label>
+</div>
+<button onclick="next(9)">Next</button>
+</div>
+
+<div class="slide">
+<div class="question">10. Your motivation comes from:</div>
+<div class="options">
+<label><input type="radio" name="q10">Problem solving</label>
+<label><input type="radio" name="q10">Innovation</label>
+<label><input type="radio" name="q10">Achieving results</label>
+<label><input type="radio" name="q10">Social impact</label>
+</div>
+<button onclick="next(10)">Next</button>
+</div>
+
+<div class="slide">
+<div class="question">11. When working on a complex task with unclear instructions, you tend to:</div>
+<div class="options">
+<label><input type="radio" name="q11">Break it into logical sub-steps</label>
+<label><input type="radio" name="q11">Think of creative approaches</label>
+<label><input type="radio" name="q11">Start experimenting</label>
+<label><input type="radio" name="q11">Seek clarification</label>
+</div>
+<button onclick="next(11)">Next</button>
+</div>
+
+<div class="slide">
+<div class="question">12. When multiple solutions exist for a real-world problem, you prefer to:</div>
+<div class="options">
+<label><input type="radio" name="q12">Choose efficient one</label>
+<label><input type="radio" name="q12">Explore innovative idea</label>
+<label><input type="radio" name="q12">Test practical solution</label>
+<label><input type="radio" name="q12">Discuss collectively</label>
+</div>
+<button onclick="next(12)">Next</button>
+</div>
+
+<div class="slide">
+<div class="question">13. When facing uncertain problem, you are likely to:</div>
+<div class="options">
+<label><input type="radio" name="q13">Analyze data</label>
+<label><input type="radio" name="q13">Imagine possibilities</label>
+<label><input type="radio" name="q13">Try prototype</label>
+<label><input type="radio" name="q13">Ask experts</label>
+</div>
+<button onclick="next(13)">Next</button>
+</div>
+
+<div class="slide">
+<div class="question">14. While working on a long-term project that fails repeatedly:</div>
+<div class="options">
+<label><input type="radio" name="q14">Re-evaluate logic</label>
+<label><input type="radio" name="q14">Redesign creatively</label>
+<label><input type="radio" name="q14">Improve via trial</label>
+<label><input type="radio" name="q14">Reorganize team</label>
+</div>
+<button onclick="next(14)">Next</button>
+</div>
+
+<div class="slide">
+<div class="question">15. In a mission-critical system, you prioritize:</div>
+<div class="options">
+<label><input type="radio" name="q15">Logical reliability</label>
+<label><input type="radio" name="q15">Innovative solution</label>
+<label><input type="radio" name="q15">Backup plans</label>
+<label><input type="radio" name="q15">Stakeholder agreement</label>
+</div>
+<button onclick="next(15)">Submit</button>
+</div>
+
+
+<!-- ADD SAME FOR Q4 to Q15 -->
+
+<!-- LAST -->
+<div class="slide">
+<div class="question">Assessment Completed 🎉</div>
+<button onclick="submitTest()">Submit</button>
+</div>
+
+</div>
+</div>
+
+<script>
+
+let count = 0;
+
+function next(qno){
+
+let options = document.getElementsByName("q"+qno)
+
+let answered=false
+
+for(let i=0;i<options.length;i++){
+if(options[i].checked){
+answered=true
+break
+}
+}
+
+if(!answered){
+alert("Please select an answer first!")
+return
+}
+
+count++
+
+document.getElementById("slider").style.transform=
+"translateX(-"+(count*100)+"%)";
+
+document.getElementById("bar").style.width=
+((count+1)/16)*100+"%";
+
+}
+
+
+</script>
+
+</body>
+</html>

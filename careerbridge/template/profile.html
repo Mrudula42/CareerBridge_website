@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+ .form-section {
+      display: none;
+      justify-content: center;
+    }
+
+    .form-box {
+      background: white;
+      padding: 35px;
+      border-radius: 18px;
+      width: 450px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    }
+
+    .form-box h3 {
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .form-box label {
+      font-weight: 500;
+      display: block;
+      margin-top: 15px;
+    }
+
+    .form-box input, .form-box select {
+      width: 100%;
+      padding: 10px;
+      margin-top: 6px;
+      border-radius: 8px;
+      border: 1px solid #ddd;
+    }
+
+    .form-box button {
+      margin-top: 25px;
+      width: 100%;
+      padding: 12px;
+      border: none;
+      border-radius: 10px;
+      background: #4f46e5;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    </style>
+  <section class="form-section" id="profile" style="display:flex">
+<div class="form-box">
+
+<h3>Create Your Profile</h3>
+
+
+
+<div style="background:#ccc;height:10px;border-radius:10px">
+<div id="bar" style="background:green;height:10px;width:0%"></div>
+</div>
+<div id="formMode">
+
+<h3>Create Profile</h3>
+
+<label>Name</label>
+<input id="name" readonly>
+
+<label>Email</label>
+<input id="email" readonly>
+
+<label>Education</label>
+<select id="education">
+<option value="">Select</option>
+<option>School</option>
+<option>Diploma</option>
+<option>Undergraduate</option>
+</select>
+
+<label>Subjects</label>
+<input id="subjects">
+
+<label>Goal</label>
+<input id="goal">
+
+<label>Domain</label>
+<input id="domain">
+
+<label>Skills</label>
+<input id="skills">
+
+<label>Interest</label>
+<input id="interest">
+
+<br><br>
+
+<button onclick="saveProfile()">Save Profile</button>
+
+</div>
+<div id="viewMode" style="display:none">
+
+<h3>Your Profile</h3>
+
+<p><b>Name :</b> <span id="vname"></span></p>
+<p><b>Email :</b> <span id="vemail"></span></p>
+<p><b>Education :</b> <span id="vedu"></span></p>
+<p><b>Subjects :</b> <span id="vsub"></span></p>
+<p><b>Goal :</b> <span id="vgoal"></span></p>
+<p><b>Domain :</b> <span id="vdomain"></span></p>
+<p><b>Skills :</b> <span id="vskills"></span></p>
+<p><b>Interest :</b> <span id="vinterest"></span></p>
+
+<br>
+<button onclick="editProfile()">Edit Profile ✏</button>
+
+</div>
+
+</div>
+</section>
+
+
+
+<script>
+
+async function checkProfile(){
+
+let res = await fetch("http://localhost:5000/getprofile",{
+credentials:"include"
+})
+
+let p = await res.text()
+
+// 🟢 PROFILE EXISTS IN DB
+if(p!="empty"){
+
+let data = JSON.parse(p)
+
+// ❌ HIDE FORM
+document.getElementById("formMode").style.display="none"
+
+// ✅ SHOW PROFILE VIEW
+document.getElementById("viewMode").style.display="block"
+
+// show stored values
+document.getElementById("vname").innerText =
+document.getElementById("name").value
+
+document.getElementById("vemail").innerText =
+document.getElementById("email").value
+
+document.getElementById("vedu").innerText=data.education
+document.getElementById("vsub").innerText=data.subjects
+document.getElementById("vgoal").innerText=data.goal
+document.getElementById("vdomain").innerText=data.domain
+document.getElementById("vskills").innerText=data.skills
+document.getElementById("vinterest").innerText=data.interest
+
+}
+
+// 🔴 PROFILE NOT SAVED YET
+else{
+
+document.getElementById("formMode").style.display="block"
+document.getElementById("viewMode").style.display="none"
+
+}
+
+}
+
+
+window.onload = async function(){
+
+// get signup name + email
+let u = await fetch("http://localhost:5000/getuserdata",{
+credentials:"include"
+})
+
+let user = await u.json()
+
+document.getElementById("name").value = user.name
+document.getElementById("email").value = user.email
+
+// 🔥 NOW CHECK PROFILE EXISTS
+await checkProfile()
+
+}
+
+async function loadProfile(){
+
+let res=await fetch("http://localhost:5000/getprofile",{
+credentials:"include"
+})
+
+let p=await res.text()
+
+if(p!="empty"){
+
+let data=JSON.parse(p)
+
+// FORM HIDE
+formMode.style.display="none"
+
+// VIEW SHOW
+viewMode.style.display="block"
+
+// SHOW STORED VALUES
+vname.innerText=name.value
+vemail.innerText=email.value
+vedu.innerText=data.education
+vsub.innerText=data.subjects
+vgoal.innerText=data.goal
+vdomain.innerText=data.domain
+vskills.innerText=data.skills
+vinterest.innerText=data.interest
+}
+}
+
+
+function updateProgress(){
+
+let fields=[
+education.value,
+subjects.value,
+goal.value,
+domain.value,
+skills.value,
+interest.value
+]
+
+let filled=fields.filter(f=>f!="").length
+let percent=(filled/6)*100
+
+document.getElementById("bar").style.width=percent+"%"
+document.getElementById("percent").innerText=percent+"% Completed"
+}
+
+async function saveProfile(){
+
+let education=document.getElementById("education").value
+let subjects=document.getElementById("subjects").value
+let goal=document.getElementById("goal").value
+let domain=document.getElementById("domain").value
+let skills=document.getElementById("skills").value
+let interest=document.getElementById("interest").value
+
+let data={
+education,
+subjects,
+goal,
+domain,
+skills,
+interest
+}
+
+await fetch("http://localhost:5000/saveprofile",{
+method:"POST",
+credentials:"include",
+headers:{"Content-Type":"application/json"},
+body:JSON.stringify(data)
+})
+
+// 🔥 AFTER SAVE → SWITCH TO VIEW MODE
+await checkProfile()
+
+}
+
+async function saveProfile(){
+
+let education=document.getElementById("education").value
+let subjects=document.getElementById("subjects").value
+let goal=document.getElementById("goal").value
+let domain=document.getElementById("domain").value
+let skills=document.getElementById("skills").value
+let interest=document.getElementById("interest").value
+
+let data={
+education:education,
+subjects:subjects,
+goal:goal,
+domain:domain,
+skills:skills,
+interest:interest
+}
+
+console.log(data)   // 🔥 CHECK THIS IN CONSOLE
+
+let res=await fetch("http://localhost:5000/saveprofile",{
+method:"POST",
+credentials:"include",
+headers:{"Content-Type":"application/json"},
+body:JSON.stringify(data)
+})
+
+let msg=await res.text()
+alert(msg)
+
+checkProfile()
+}
+
+function editProfile(){
+
+document.getElementById("viewMode").style.display="none"
+document.getElementById("formMode").style.display="block"
+
+}
+
+
+</script>
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Add Course</title>
+
+<style>
+
+body{
+background:#f5f7fb;
+font-family:Poppins;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.container{
+width:600px;
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+input,select,textarea{
+width:100%;
+margin:10px 0;
+padding:10px;
+border-radius:8px;
+border:1px solid #ccc;
+}
+
+button{
+width:100%;
+padding:12px;
+background:#4f46e5;
+color:white;
+border:none;
+border-radius:10px;
+cursor:pointer;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Add Course Details</h2>
+
+<form onsubmit="addCourse(event)">
+
+<input id="course_name" placeholder="Course Name" required>
+
+<select id="domain">
+<option>AI</option>
+<option>Cloud</option>
+<option>Cyber</option>
+<option>Data</option>
+<option>FullStack</option>
+<option>IoT</option>
+<option>Mobile</option>
+</select>
+
+<input id="duration" placeholder="Course Duration (e.g 3 Months)">
+
+<select id="difficulty">
+<option>Beginner</option>
+<option>Intermediate</option>
+<option>Advanced</option>
+</select>
+
+<input id="skills" placeholder="Skills Required">
+
+<input id="tools" placeholder="Tools Used">
+
+<textarea id="syllabus" placeholder="Paste Full Course Syllabus Here"></textarea>
+
+<input id="career_outcome" placeholder="Career Outcome">
+
+<button>Add Course</button>
+
+</form>
+
+</div>
+
+<script>
+
+async function addCourse(e){
+
+e.preventDefault()
+
+let data={
+course_name:course_name.value,
+domain:domain.value,
+duration:duration.value,
+difficulty:difficulty.value,
+skills:skills.value,
+tools:tools.value,
+syllabus:syllabus.value,
+career_outcome:career_outcome.value
+}
+
+let res=await fetch("http://127.0.0.1:5000/addcourse",{
+method:"POST",
+headers:{"Content-Type":"application/json"},
+body:JSON.stringify(data)
+})
+
+let msg=await res.text()
+alert(msg)
+
+}
+
+</script>
+
+</body>
+</html>

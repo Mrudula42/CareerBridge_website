@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Mobile App Development Domain</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins', sans-serif;
+}
+
+body{
+  background:#f4f7fb;
+  color:#333;
+}
+
+/* Hero Section */
+.hero{
+  background: linear-gradient(135deg,#36d1dc,#5b86e5);
+  color:white;
+  text-align:center;
+  padding:80px 20px;
+}
+
+.hero h1{
+  font-size:42px;
+  font-weight:700;
+}
+
+.hero p{
+  margin-top:15px;
+  font-size:18px;
+  max-width:700px;
+  margin:auto;
+}
+
+.btn{
+  display:inline-block;
+  margin-top:25px;
+  padding:12px 25px;
+  border-radius:30px;
+  text-decoration:none;
+  font-weight:600;
+  margin-right:10px;
+}
+
+.btn-primary{
+  background:white;
+  color:#36d1dc;
+}
+
+.btn-secondary{
+  background:transparent;
+  border:2px solid white;
+  color:white;
+}
+
+/* Section Common */
+.section{
+  padding:60px 20px;
+  max-width:1100px;
+  margin:auto;
+}
+
+.section h2{
+  text-align:center;
+  font-size:30px;
+  margin-bottom:30px;
+  color:#36d1dc;
+}
+
+/* About Box */
+.about-box{
+  background:white;
+  padding:30px;
+  border-radius:12px;
+  box-shadow:0 4px 15px rgba(0,0,0,0.08);
+  text-align:center;
+  line-height:1.7;
+}
+
+/* Objective */
+.objective{
+  background:linear-gradient(135deg,#f1f4f4,#f9fafb);
+  color:rgb(4, 4, 4);
+  padding:30px;
+  border-radius:12px;
+  text-align:center;
+  font-size:18px;
+  box-shadow:0 4px 20px rgba(0,0,0,0.1);
+}
+
+/* Skills Grid */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+}
+
+.card{
+  background:white;
+  padding:25px;
+  border-radius:12px;
+  text-align:center;
+  box-shadow:0 4px 15px rgba(0,0,0,0.08);
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-8px);
+}
+
+.card h3{
+  color:#36d1dc;
+  margin-bottom:10px;
+}
+
+/* Tools */
+.tools{
+  text-align:center;
+  padding:20px 0;
+}
+
+.tag{
+  display:inline-block;
+  background:#e6fbff;
+  color:#36d1dc;
+  padding:16px 28px;
+  border-radius:30px;
+  margin:12px;
+  font-weight:600;
+  font-size:18px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.1);
+  transition:0.3s;
+}
+
+.tag:hover{
+  transform:scale(1.1);
+  background:#36d1dc;
+  color:white;
+}
+
+/* Career Roles */
+.roles{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:20px;
+}
+
+.role-card{
+  background:white;
+  padding:25px;
+  border-radius:12px;
+  text-align:center;
+  box-shadow:0 4px 15px rgba(0,0,0,0.08);
+  font-weight:600;
+  transition:0.3s;
+}
+
+.role-card:hover{
+  background:#36d1dc;
+  color:white;
+  transform:scale(1.05);
+}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,#36d1dc,#5b86e5);
+  color:white;
+  text-align:center;
+  padding:60px 20px;
+}
+
+.cta h2{
+  font-size:32px;
+  margin-bottom:20px;
+}
+
+@media(max-width:768px){
+  .hero h1{
+    font-size:30px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Hero Section -->
+<section class="hero">
+  <h1>Mobile App Development</h1>
+  <p>Design and build high-performance Android and iOS applications for modern digital experiences.</p>
+  <a href="#" class="btn btn-primary">📱 Explore Mobile Dev Roadmap</a>
+  <a href="#" class="btn btn-secondary">🧪 Take Skill Assessment</a>
+</section>
+
+<!-- About -->
+<section class="section">
+  <h2>About the Domain</h2>
+  <div class="about-box">
+    Mobile App Development focuses on designing and building applications for smartphones and tablets on Android and iOS platforms.
+  </div>
+</section>
+
+<!-- Objective -->
+<section class="section">
+  <h2>Objective</h2>
+  <div class="objective">
+    To develop high-performance and user-friendly mobile applications for various industries.
+  </div>
+</section>
+
+<!-- Skills -->
+<section class="section">
+  <h2>Skills You Will Gain</h2>
+  <div class="grid">
+    <div class="card"><h3>📱 Android & iOS Basics</h3><p>Understand mobile platforms and app lifecycle.</p></div>
+    <div class="card"><h3>🔄 Cross-Platform Development</h3><p>Build apps using Flutter or React Native.</p></div>
+    <div class="card"><h3>🎨 UI/UX Design</h3><p>Create intuitive and attractive mobile interfaces.</p></div>
+    <div class="card"><h3>🔗 API Integration</h3><p>Connect apps with backend services and APIs.</p></div>
+    <div class="card"><h3>🚀 Testing & Publishing</h3><p>Test, optimize and publish apps on app stores.</p></div>
+  </div>
+</section>
+
+<!-- Tools -->
+<section class="section">
+  <h2>Tools & Technologies</h2>
+  <div class="tools">
+    <span class="tag">Flutter</span>
+    <span class="tag">React Native</span>
+    <span class="tag">Kotlin</span>
+    <span class="tag">Swift</span>
+    <span class="tag">Firebase</span>
+  </div>
+</section>
+
+<!-- Career Roles -->
+<section class="section">
+  <h2>Career Roles / Job Profiles</h2>
+  <div class="roles">
+    <div class="role-card">📱 Android Developer</div>
+    <div class="role-card">🍎 iOS Developer</div>
+    <div class="role-card">📲 Mobile App Developer</div>
+    <div class="role-card">🎨 UI/UX Designer</div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <h2>Start Your Mobile App Development Journey Today!</h2>
+  <a href="#" class="btn btn-primary">Take Mobile Dev Skill Test</a>
+  <a href="#" class="btn btn-secondary">View Learning Roadmap</a>
+</section>
+
+</body>
+</html>

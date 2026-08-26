@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>DevOps & Automation Domain</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins', sans-serif;
+}
+
+body{
+  background:#f4f7fb;
+  color:#333;
+}
+
+/* Hero Section */
+.hero{
+  background: linear-gradient(135deg,#00c6ff,#0072ff);
+  color:white;
+  text-align:center;
+  padding:80px 20px;
+}
+
+.hero h1{
+  font-size:42px;
+  font-weight:700;
+}
+
+.hero p{
+  margin-top:15px;
+  font-size:18px;
+  max-width:700px;
+  margin:auto;
+}
+
+.btn{
+  display:inline-block;
+  margin-top:25px;
+  padding:12px 25px;
+  border-radius:30px;
+  text-decoration:none;
+  font-weight:600;
+  margin-right:10px;
+}
+
+.btn-primary{
+  background:white;
+  color:#0072ff;
+}
+
+.btn-secondary{
+  background:transparent;
+  border:2px solid white;
+  color:white;
+}
+
+/* Common Section */
+.section{
+  padding:60px 20px;
+  max-width:1100px;
+  margin:auto;
+}
+
+.section h2{
+  text-align:center;
+  font-size:30px;
+  margin-bottom:30px;
+  color:#0072ff;
+}
+
+/* About Box */
+.about-box{
+  background:white;
+  padding:30px;
+  border-radius:12px;
+  box-shadow:0 4px 15px rgba(0,0,0,0.08);
+  text-align:center;
+  line-height:1.7;
+}
+
+/* Objective */
+.objective{
+  background:linear-gradient(135deg,#fcfdfe,#f0f1f1);
+  color:rgb(4, 4, 4);
+  padding:30px;
+  border-radius:12px;
+  text-align:center;
+  font-size:18px;
+  box-shadow:0 4px 20px rgba(0,0,0,0.1);
+}
+
+/* Skills Grid */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+}
+
+.card{
+  background:white;
+  padding:25px;
+  border-radius:12px;
+  text-align:center;
+  box-shadow:0 4px 15px rgba(0,0,0,0.08);
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-8px);
+}
+
+.card h3{
+  color:#0072ff;
+  margin-bottom:10px;
+}
+
+/* Tools */
+.tools{
+  text-align:center;
+  padding:20px 0;
+}
+
+.tag{
+  display:inline-block;
+  background:#e6f0ff;
+  color:#0072ff;
+  padding:16px 28px;
+  border-radius:30px;
+  margin:12px;
+  font-weight:600;
+  font-size:18px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.1);
+  transition:0.3s;
+}
+
+.tag:hover{
+  transform:scale(1.1);
+  background:#0072ff;
+  color:white;
+}
+
+/* Career Roles */
+.roles{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:20px;
+}
+
+.role-card{
+  background:white;
+  padding:25px;
+  border-radius:12px;
+  text-align:center;
+  box-shadow:0 4px 15px rgba(0,0,0,0.08);
+  font-weight:600;
+  transition:0.3s;
+}
+
+.role-card:hover{
+  background:#0072ff;
+  color:white;
+  transform:scale(1.05);
+}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,#00c6ff,#0072ff);
+  color:white;
+  text-align:center;
+  padding:60px 20px;
+}
+
+.cta h2{
+  font-size:32px;
+  margin-bottom:20px;
+}
+
+@media(max-width:768px){
+  .hero h1{
+    font-size:30px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Hero Section -->
+<section class="hero">
+  <h1>DevOps & Automation</h1>
+  <p>Automate workflows, improve collaboration, and accelerate software delivery using modern DevOps practices.</p>
+  <a href="#" class="btn btn-primary">⚙️ Explore DevOps Roadmap</a>
+  <a href="#" class="btn btn-secondary">🧪 Take Skill Assessment</a>
+</section>
+
+<!-- About -->
+<section class="section">
+  <h2>About the Domain</h2>
+  <div class="about-box">
+    DevOps integrates development and operations teams to automate workflows, improve collaboration, and accelerate software delivery.
+  </div>
+</section>
+
+<!-- Objective -->
+<section class="section">
+  <h2>Objective</h2>
+  <div class="objective">
+    To streamline development processes through automation, monitoring, and continuous integration practices.
+  </div>
+</section>
+
+<!-- Skills -->
+<section class="section">
+  <h2>Skills You Will Gain</h2>
+  <div class="grid">
+    <div class="card"><h3>🔁 CI/CD Pipelines</h3><p>Automate build, test, and deployment processes.</p></div>
+    <div class="card"><h3>📂 Version Control</h3><p>Manage code using Git and collaborative workflows.</p></div>
+    <div class="card"><h3>🐳 Containerization</h3><p>Package applications using Docker containers.</p></div>
+    <div class="card"><h3>🏗 Infrastructure Automation</h3><p>Automate infrastructure provisioning and scaling.</p></div>
+    <div class="card"><h3>📊 Monitoring & Tuning</h3><p>Track performance and optimize system reliability.</p></div>
+  </div>
+</section>
+
+<!-- Tools -->
+<section class="section">
+  <h2>Tools & Technologies</h2>
+  <div class="tools">
+    <span class="tag">Git & GitHub</span>
+    <span class="tag">Jenkins</span>
+    <span class="tag">Docker</span>
+    <span class="tag">Kubernetes</span>
+    <span class="tag">Linux</span>
+  </div>
+</section>
+
+<!-- Career Roles -->
+<section class="section">
+  <h2>Career Roles / Job Profiles</h2>
+  <div class="roles">
+    <div class="role-card">⚙️ DevOps Engineer</div>
+    <div class="role-card">🤖 Automation Engineer</div>
+    <div class="role-card">📈 Site Reliability Engineer</div>
+    <div class="role-card">☁️ Cloud DevOps Specialist</div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <h2>Start Your DevOps Career Journey Today!</h2>
+  <a href="#" class="btn btn-primary">Take DevOps Skill Test</a>
+  <a href="#" class="btn btn-secondary">View Learning Roadmap</a>
+</section>
+
+</body>
+</html>

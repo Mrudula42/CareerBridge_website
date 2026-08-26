@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>AI & Machine Learning Domain</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body{
+  background:#f4f7fb;
+  color:#333;
+}
+/* ================= NAVBAR ================= */
+
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 60px;
+  background:white;
+  box-shadow:0 4px 15px rgba(0,0,0,0.05);
+  position:sticky;
+  top:0;
+  z-index:1000;
+}
+
+/* Left side */
+.nav-left{
+  display:flex;
+  align-items:center;
+}
+
+.logo{
+  color:#5b8cff;
+  font-weight:700;
+  font-size:22px;
+}
+
+/* Center menu */
+.nav-center{
+  list-style:none;
+  display:flex;
+  align-items:center;
+  gap:35px;
+}
+
+.nav-center li{
+  font-weight:500;
+  cursor:pointer;
+  position:relative;
+}
+
+.nav-center li a{
+  text-decoration:none;
+  color:#333;
+}
+
+.nav-center li:hover,
+.nav-center li a:hover{
+  color:#5b8cff;
+}
+
+/* Dropdown */
+.dropdown-content{
+  display:none;
+  position:absolute;
+  top:35px;
+  left:0;
+  background:white;
+  min-width:180px;
+  box-shadow:0 8px 20px rgba(0,0,0,0.1);
+  border-radius:8px;
+  overflow:hidden;
+}
+
+.dropdown-content a{
+  display:block;
+  padding:12px 15px;
+  text-decoration:none;
+  color:#333;
+}
+
+.dropdown-content a:hover{
+  background:#f4f7fb;
+  color:#5b8cff;
+}
+
+.dropdown:hover .dropdown-content{
+  display:block;
+}
+
+/* Remove mobile stacking */
+@media(max-width:768px){
+  .navbar{
+    flex-direction:row;
+  }
+}
+
+
+/* Hero Section */
+.hero{
+  background: linear-gradient(135deg,#5b8cff,#7f53ff);
+  color:white;
+  text-align:center;
+  padding:80px 20px;
+}
+
+.hero h1{
+  font-size:42px;
+  font-weight:700;
+}
+
+.hero p{
+  margin-top:15px;
+  font-size:18px;
+  max-width:700px;
+  margin-left:auto;
+  margin-right:auto;
+}
+
+.btn{
+  display:inline-block;
+  margin-top:25px;
+  padding:12px 25px;
+  border-radius:30px;
+  text-decoration:none;
+  font-weight:600;
+  margin-right:10px;
+}
+
+.btn-primary{
+  background:white;
+  color:#5b8cff;
+}
+
+.btn-secondary{
+  background:transparent;
+  border:2px solid white;
+  color:white;
+}
+
+/* Section Common */
+.section{
+  padding:60px 20px;
+  max-width:1100px;
+  margin:auto;
+}
+
+.section h2{
+  text-align:center;
+  font-size:30px;
+  margin-bottom:30px;
+  color:#5b8cff;
+}
+
+/* About Box */
+.about-box{
+  background:white;
+  padding:30px;
+  border-radius:12px;
+  box-shadow:0 4px 15px rgba(0,0,0,0.08);
+  text-align:center;
+  line-height:1.7;
+}
+
+/* Objective Highlight */
+.objective{
+  background:linear-gradient(135deg,#f8f7f9,#f9fafd);
+  color:rgb(7, 7, 7);
+  padding:30px;
+  border-radius:12px;
+  text-align:center;
+  font-size:18px;
+  box-shadow:0 4px 20px rgba(0,0,0,0.1);
+}
+
+/* Skills Grid */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+}
+
+.card{
+  background:white;
+  padding:25px;
+  border-radius:12px;
+  text-align:center;
+  box-shadow:0 4px 15px rgba(0,0,0,0.08);
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-8px);
+}
+
+.card h3{
+  color:#7f53ff;
+  margin-bottom:10px;
+}
+
+/* Tools Tags */
+.tools{
+  text-align:center;
+}
+
+
+.tag{
+  display:inline-block;
+  background:#eef2ff;
+  color:#5b8cff;
+  padding:16px 28px;   /* increased padding */
+  border-radius:30px;
+  margin:12px;
+  font-weight:600;
+  font-size:18px;      /* bigger text */
+  box-shadow:0 4px 12px rgba(0,0,0,0.1);
+  transition:0.3s;
+}
+
+.tag:hover{
+  transform:scale(1.1);
+  background:#5b8cff;
+  color:white;
+}
+
+
+/* Career Roles */
+.roles{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:20px;
+}
+
+.role-card{
+  background:white;
+  padding:25px;
+  border-radius:12px;
+  text-align:center;
+  box-shadow:0 4px 15px rgba(0,0,0,0.08);
+  font-weight:600;
+  transition:0.3s;
+}
+
+.role-card:hover{
+  background:#5b8cff;
+  color:white;
+  transform:scale(1.05);
+}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,#5b8cff,#7f53ff);
+  color:white;
+  text-align:center;
+  padding:60px 20px;
+}
+
+.cta h2{
+  font-size:32px;
+  margin-bottom:20px;
+}
+
+@media(max-width:768px){
+  .hero h1{
+    font-size:30px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+  <nav class="navbar">
+  <!-- Left Logo -->
+  <div class="nav-left">
+    <h2 class="logo">Career Bridge</h2>
+  </div>
+
+  <!-- Center Links -->
+  <ul class="nav-center">
+    
+     <li> <a href="/">Home</a></li>
+    <li class="dropdown">
+      <span class="dropbtn">All Courses ▾</span>
+      <div class="dropdown-content">
+        <a href="#">Software Development</a>
+        <a href="#">Data Science</a>
+        <a href="#">UI/UX Design</a>
+        <a href="#">Business Analytics</a>
+      </div>
+    </li>
+    <li onclick="checkLoginAndProceed('profile')">Profile</li>
+
+    <li onclick="openSignup()">Signup</li>
+    <li onclick="openSignin()">Signin</li>
+  </ul>
+</nav>
+<!-- Hero Section -->
+<section class="hero">
+  <h1>Artificial Intelligence & Machine Learning</h1>
+  <p>Build intelligent systems that learn from data and power the future of technology.</p>
+  <a href="#" class="btn btn-primary">🚀 Explore Roadmap</a>
+  <a onclick="startQuiz('AI')" class="btn btn-secondary">
+📊 Take Skill Assessment
+</a>
+</section>
+
+<!-- About Domain -->
+<section class="section">
+  <h2>About the Domain</h2>
+  <div class="about-box">
+    Artificial Intelligence (AI) and Machine Learning (ML) focus on creating intelligent systems that analyze data, learn patterns, and make decisions with minimal human intervention.  
+    This domain powers chatbots, recommendation systems, autonomous vehicles, and virtual assistants.
+  </div>
+</section>
+
+<!-- Objective -->
+<section class="section">
+  <h2>Objective</h2>
+  <div class="objective">
+    To develop smart systems that solve complex real-world problems using data-driven algorithms and predictive models.
+  </div>
+</section>
+
+<!-- Skills -->
+<section class="section">
+  <h2>Skills You Will Gain</h2>
+  <div class="grid">
+    <div class="card"><h3>🐍 Python Programming</h3><p>Core language for AI & ML development.</p></div>
+    <div class="card"><h3>🧹 Data Preprocessing</h3><p>Clean and prepare data for models.</p></div>
+    <div class="card"><h3>📊 Machine Learning</h3><p>Supervised & Unsupervised learning techniques.</p></div>
+    <div class="card"><h3>🧠 Neural Networks</h3><p>Deep learning and advanced model basics.</p></div>
+    <div class="card"><h3>💬 NLP</h3><p>Process and analyze human language data.</p></div>
+    <div class="card"><h3>📈 Model Optimization</h3><p>Evaluate and improve model performance.</p></div>
+  </div>
+</section>
+
+<!-- Tools -->
+<section class="section">
+  <h2>Tools & Technologies</h2>
+  <div class="tools">
+    <span class="tag">Python</span>
+    <span class="tag">TensorFlow</span>
+    <span class="tag">Keras</span>
+    <span class="tag">Scikit-learn</span>
+    <span class="tag">Pandas</span>
+    <span class="tag">NumPy</span>
+    <span class="tag">Jupyter Notebook</span>
+  </div>
+</section>
+
+<!-- Career Roles -->
+<section class="section">
+  <h2>Career Roles / Job Profiles</h2>
+  <div class="roles">
+    <div class="role-card">🤖 AI Engineer</div>
+    <div class="role-card">🧠 Machine Learning Engineer</div>
+    <div class="role-card">📊 Data Scientist</div>
+    <div class="role-card">💬 NLP Engineer</div>
+    <div class="role-card">🔬 AI Research Analyst</div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <h2>Start Your AI Career Journey Today!</h2>
+  <a href="#" class="btn btn-primary">Explore Courses</a>
+  <a href="#" class="btn btn-secondary">View Learning Roadmap</a>
+</section>
+
+<script>
+function startQuiz(domain){
+  localStorage.setItem("domain", domain);
+  window.location.href = "quiz.html";
+}
+</script>
+</body>
+</html>

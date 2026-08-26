@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Internet of Things (IoT) Domain</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins', sans-serif;
+}
+
+body{
+  background:#f4f7fb;
+  color:#333;
+}
+
+/* Hero Section */
+.hero{
+  background: linear-gradient(135deg,#ff9966,#ff5e62);
+  color:white;
+  text-align:center;
+  padding:80px 20px;
+}
+
+.hero h1{
+  font-size:42px;
+  font-weight:700;
+}
+
+.hero p{
+  margin-top:15px;
+  font-size:18px;
+  max-width:700px;
+  margin:auto;
+}
+
+.btn{
+  display:inline-block;
+  margin-top:25px;
+  padding:12px 25px;
+  border-radius:30px;
+  text-decoration:none;
+  font-weight:600;
+  margin-right:10px;
+}
+
+.btn-primary{
+  background:white;
+  color:#ff5e62;
+}
+
+.btn-secondary{
+  background:transparent;
+  border:2px solid white;
+  color:white;
+}
+
+/* Section Common */
+.section{
+  padding:60px 20px;
+  max-width:1100px;
+  margin:auto;
+}
+
+.section h2{
+  text-align:center;
+  font-size:30px;
+  margin-bottom:30px;
+  color:#ff5e62;
+}
+
+/* About Box */
+.about-box{
+  background:white;
+  padding:30px;
+  border-radius:12px;
+  box-shadow:0 4px 15px rgba(0,0,0,0.08);
+  text-align:center;
+  line-height:1.7;
+}
+
+/* Objective */
+.objective{
+  background:linear-gradient(135deg,#fffefe,#f6f2f2);
+  color:rgb(7, 7, 7);
+  padding:30px;
+  border-radius:12px;
+  text-align:center;
+  font-size:18px;
+  box-shadow:0 4px 20px rgba(0,0,0,0.1);
+}
+
+/* Skills Grid */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+}
+
+.card{
+  background:white;
+  padding:25px;
+  border-radius:12px;
+  text-align:center;
+  box-shadow:0 4px 15px rgba(0,0,0,0.08);
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-8px);
+}
+
+.card h3{
+  color:#ff5e62;
+  margin-bottom:10px;
+}
+
+/* Tools */
+.tools{
+  text-align:center;
+  padding:20px 0;
+}
+
+.tag{
+  display:inline-block;
+  background:#ffe6e6;
+  color:#ff5e62;
+  padding:16px 28px;
+  border-radius:30px;
+  margin:12px;
+  font-weight:600;
+  font-size:18px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.1);
+  transition:0.3s;
+}
+
+.tag:hover{
+  transform:scale(1.1);
+  background:#ff5e62;
+  color:white;
+}
+
+/* Career Roles */
+.roles{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:20px;
+}
+
+.role-card{
+  background:white;
+  padding:25px;
+  border-radius:12px;
+  text-align:center;
+  box-shadow:0 4px 15px rgba(0,0,0,0.08);
+  font-weight:600;
+  transition:0.3s;
+}
+
+.role-card:hover{
+  background:#ff5e62;
+  color:white;
+  transform:scale(1.05);
+}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,#ff9966,#ff5e62);
+  color:white;
+  text-align:center;
+  padding:60px 20px;
+}
+
+.cta h2{
+  font-size:32px;
+  margin-bottom:20px;
+}
+
+@media(max-width:768px){
+  .hero h1{
+    font-size:30px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Hero Section -->
+<section class="hero">
+  <h1>Internet of Things (IoT)</h1>
+  <p>Connect smart devices to the internet for real-time monitoring, automation, and intelligent data exchange.</p>
+  <a href="#" class="btn btn-primary">🔌 Explore IoT Roadmap</a>
+  <a href="#" class="btn btn-secondary">📡 Take Skill Assessment</a>
+</section>
+
+<!-- About -->
+<section class="section">
+  <h2>About the Domain</h2>
+  <div class="about-box">
+    IoT connects physical devices to the internet, enabling smart monitoring, automation, and real-time data exchange across industries.
+  </div>
+</section>
+
+<!-- Objective -->
+<section class="section">
+  <h2>Objective</h2>
+  <div class="objective">
+    To design intelligent connected systems that enhance automation and improve efficiency.
+  </div>
+</section>
+
+<!-- Skills -->
+<section class="section">
+  <h2>Skills You Will Gain</h2>
+  <div class="grid">
+    <div class="card"><h3>🔧 Embedded Systems</h3><p>Understand hardware components and microcontrollers.</p></div>
+    <div class="card"><h3>📡 Sensor Integration</h3><p>Connect and manage sensors for real-time data.</p></div>
+    <div class="card"><h3>💻 Microcontroller Programming</h3><p>Program Arduino, NodeMCU and similar boards.</p></div>
+    <div class="card"><h3>🌐 IoT Protocols</h3><p>Use MQTT and communication protocols for devices.</p></div>
+    <div class="card"><h3>☁️ Cloud Integration</h3><p>Store and analyze IoT data using cloud platforms.</p></div>
+  </div>
+</section>
+
+<!-- Tools -->
+<section class="section">
+  <h2>Tools & Technologies</h2>
+  <div class="tools">
+    <span class="tag">Arduino</span>
+    <span class="tag">Raspberry Pi</span>
+    <span class="tag">NodeMCU</span>
+    <span class="tag">MQTT</span>
+    <span class="tag">ThingSpeak</span>
+  </div>
+</section>
+
+<!-- Career Roles -->
+<section class="section">
+  <h2>Career Roles / Job Profiles</h2>
+  <div class="roles">
+    <div class="role-card">🌐 IoT Engineer</div>
+    <div class="role-card">🔧 Embedded Systems Developer</div>
+    <div class="role-card">🤖 Automation Engineer</div>
+    <div class="role-card">🤖 Robotics Engineer</div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <h2>Start Your IoT Career Journey Today!</h2>
+  <a href="#" class="btn btn-primary">Take IoT Skill Test</a>
+  <a href="#" class="btn btn-secondary">View Learning Roadmap</a>
+</section>
+
+</body>
+</html>
